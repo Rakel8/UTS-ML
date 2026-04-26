@@ -1,0 +1,28 @@
+model,model_key,train_accuracy,accuracy,precision_macro,recall_macro,f1_macro,cv_mean_accuracy,cv_std_accuracy,confusion_matrix,classification_report
+Decision Tree,decision_tree,1.0,0.9475,0.9475541540526404,0.9475,0.9474984118269578,0.9352499999999999,0.006454165321712821,"[[942, 58], [47, 953]]","              precision    recall  f1-score   support
+
+           0       0.95      0.94      0.95      1000
+           1       0.94      0.95      0.95      1000
+
+    accuracy                           0.95      2000
+   macro avg       0.95      0.95      0.95      2000
+weighted avg       0.95      0.95      0.95      2000
+"
+Naive Bayes,naive_bayes,0.920625,0.926,0.9260835123684242,0.926,0.9259963738223174,0.92075,0.0032210246816812664,"[[933, 67], [81, 919]]","              precision    recall  f1-score   support
+
+           0       0.92      0.93      0.93      1000
+           1       0.93      0.92      0.93      1000
+
+    accuracy                           0.93      2000
+   macro avg       0.93      0.93      0.93      2000
+weighted avg       0.93      0.93      0.93      2000
+"
+SVM,svm,0.93575,0.9395,0.9396270522180911,0.9395,0.9394956285591634,0.9323750000000001,0.002449489742783194,"[[948, 52], [69, 931]]","              precision    recall  f1-score   support
+
+           0       0.93      0.95      0.94      1000
+           1       0.95      0.93      0.94      1000
+
+    accuracy                           0.94      2000
+   macro avg       0.94      0.94      0.94      2000
+weighted avg       0.94      0.94      0.94      2000
+"

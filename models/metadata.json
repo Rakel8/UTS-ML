@@ -1,0 +1,19 @@
+{
+  "feature_names": [
+    "diameter",
+    "weight",
+    "red",
+    "green",
+    "blue"
+  ],
+  "label_classes": [
+    "grapefruit",
+    "orange"
+  ],
+  "best_model_key": "decision_tree",
+  "best_model_name": "Decision Tree",
+  "data_path": "data/citrus.csv",
+  "random_state": 42,
+  "test_size": 0.2,
+  "cv_splits": 5
+}
